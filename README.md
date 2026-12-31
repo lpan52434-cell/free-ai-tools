@@ -8,6 +8,16 @@
 
 目前覆盖：腾讯 TokenHub、Groq、智谱 GLM、硅基流动、Cerebras 等。
 
+## 实测清单（逐篇）
+
+- [腾讯 TokenHub](tencent-tokenhub.md)
+- [Groq](groq.md)
+- [智谱 GLM](zhipu.md)
+- [Plugsky](plugsky.md)
+- [Cloudflare Workers AI](cloudflare-workers-ai.md)
+- [OpenRouter](openrouter.md)
+- [Coarena](coarena.md)（2027-01-01 实测，附 Requesty 同日 429 复测记录）
+
 ## 表格列说明
 
 | 列名 | 含义 |
