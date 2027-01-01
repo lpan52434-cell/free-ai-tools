@@ -17,6 +17,7 @@
 - [Cloudflare Workers AI](cloudflare-workers-ai.md)
 - [OpenRouter](openrouter.md)
 - [Coarena](coarena.md)（2027-01-01 实测，附 Requesty 同日 429 复测记录）
+- [DreamPrompting](dreamprompting.md)（2027-01-02 实测，滚动 24h 50 万 tokens，忙时可能暂停）
 
 ## 表格列说明
 
